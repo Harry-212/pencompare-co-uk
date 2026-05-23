@@ -1,0 +1,17 @@
+
+  #  /opt/alt/alt-nodejs20/root/bin/node[3160073]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0x7f2a541e29f0 node::Assert(node::AssertionInfo const&) [/opt/alt/alt-nodejs20/root/usr/bin/../lib/libnode.so.115]
+ 2: 0x7f2a5426b10c node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/opt/alt/alt-nodejs20/root/usr/bin/../lib/libnode.so.115]
+ 3: 0x7f2a5426b27f node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/opt/alt/alt-nodejs20/root/usr/bin/../lib/libnode.so.115]
+ 4: 0x7f2a541961c0 node::V8Platform::Initialize(int) [/opt/alt/alt-nodejs20/root/usr/bin/../lib/libnode.so.115]
+ 5: 0x7f2a54191cb5  [/opt/alt/alt-nodejs20/root/usr/bin/../lib/libnode.so.115]
+ 6: 0x7f2a541935a1 node::Start(int, char**) [/opt/alt/alt-nodejs20/root/usr/bin/../lib/libnode.so.115]
+ 7: 0x7f2a5242a610  [/lib64/libc.so.6]
+ 8: 0x7f2a5242a6c0 __libc_start_main [/lib64/libc.so.6]
+ 9: 0x402035 _start [/opt/alt/alt-nodejs20/root/bin/node]
+lscgid: execve():/opt/alt/alt-nodejs20/root/bin/node: Resource temporarily unavailable
+lscgid: execve():/opt/alt/alt-nodejs20/root/bin/node: Resource temporarily unavailable

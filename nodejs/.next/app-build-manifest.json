@@ -1,0 +1,461 @@
+{
+  "pages": {
+    "/not-found": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/not-found-bb4485fcdb5bfe2a.js"
+    ],
+    "/_not-found/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/_not-found/page-5aa3a2fb31fb9977.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/css/7cca8e2c5137bd71.css",
+      "static/css/ed8daed4df703a22.css",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/5040-cdc9d12e073c7545.js",
+      "static/chunks/3283-1b2fdde5b522cd02.js",
+      "static/chunks/app/layout-acf8fcd492e8b115.js"
+    ],
+    "/[slug]/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/[slug]/page-df601f6238e37f6a.js"
+    ],
+    "/affiliate-disclosure/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/affiliate-disclosure/page-7350bd3a3a9a07f4.js"
+    ],
+    "/blog/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/blog/page-d0c66c8028515354.js"
+    ],
+    "/about/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/about/page-ed97e2ff9e9b49b7.js"
+    ],
+    "/compare-wegovy-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/compare-wegovy-uk/page-a0a026f029b43edb.js"
+    ],
+    "/compare-mounjaro-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/compare-mounjaro-uk/page-bfe6c92a5c491bcb.js"
+    ],
+    "/admin/plagiarism-report/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/admin/plagiarism-report/page-c231708d02e08abf.js"
+    ],
+    "/compare-weight-loss-injections-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/2656-af4d64500b3a171d.js",
+      "static/chunks/app/compare-weight-loss-injections-uk/page-dd9e0d9b6cef94ff.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/contact/page-0e39323390c7a462.js"
+    ],
+    "/editorial-policy/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/editorial-policy/page-8740a356281b1b33.js"
+    ],
+    "/blog/[slug]/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/blog/[slug]/page-db0bb345e858e75a.js"
+    ],
+    "/gphc-registered-online-pharmacies-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/gphc-registered-online-pharmacies-guide/page-ad02d04a53145e91.js"
+    ],
+    "/glp1-side-effects/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/glp1-side-effects/page-70cbcddf01594476.js"
+    ],
+    "/helpful-guides/glp1-vs-gip/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/glp1-vs-gip/page-c6b996b95a8ee4e4.js"
+    ],
+    "/helpful-guides/eligibility/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/eligibility/page-c7ed636069f41bbe.js"
+    ],
+    "/helpful-guides/how-glp1-works/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/how-glp1-works/page-bc421cf3c7dd378e.js"
+    ],
+    "/helpful-guides/nhs-vs-private/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/nhs-vs-private/page-d879634952db78aa.js"
+    ],
+    "/helpful-guides/what-is-liraglutide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/what-is-liraglutide/page-9015c5f2f1376d68.js"
+    ],
+    "/helpful-guides/safety/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/safety/page-13ec6f702092340f.js"
+    ],
+    "/helpful-guides/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/2656-af4d64500b3a171d.js",
+      "static/chunks/app/helpful-guides/page-db36d35ea9cdcd45.js"
+    ],
+    "/helpful-guides/what-is-mounjaro/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/helpful-guides/what-is-mounjaro/page-91634e70d6edfa5f.js"
+    ],
+    "/helpful-guides/side-effects/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/side-effects/page-c2b10644b36d9daa.js"
+    ],
+    "/helpful-guides/what-is-tirzepatide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/helpful-guides/what-is-tirzepatide/page-7e772b490338a1fd.js"
+    ],
+    "/helpful-guides/what-is-saxenda/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/helpful-guides/what-is-saxenda/page-2564c8e3036eadf5.js"
+    ],
+    "/helpful-guides/what-is-wegovy/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/helpful-guides/what-is-wegovy/page-a8e73519a9a675a0.js"
+    ],
+    "/locations/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/locations/page-087b7774b6f7a8c9.js"
+    ],
+    "/mounjaro-discount-codes/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/mounjaro-discount-codes/page-ad03aa730b66fcf6.js"
+    ],
+    "/mounjaro-dosage-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/mounjaro-dosage-guide/page-4429d2e8c2e31f41.js"
+    ],
+    "/how-to-get-weight-loss-injections-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/how-to-get-weight-loss-injections-uk/page-f7e5e5c4e99ca502.js"
+    ],
+    "/mounjaro-vs-saxenda-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/mounjaro-vs-saxenda-uk/page-fac688540e08c97d.js"
+    ],
+    "/mounjaro-side-effects-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/mounjaro-side-effects-guide/page-91cd7c203d6e4f01.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/5040-cdc9d12e073c7545.js",
+      "static/chunks/app/page-2dbba6776ee73cee.js"
+    ],
+    "/privacy/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/privacy/page-405f99e54336be32.js"
+    ],
+    "/mounjaro-prices-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/5040-cdc9d12e073c7545.js",
+      "static/chunks/2656-af4d64500b3a171d.js",
+      "static/chunks/6066-028f37a6a2db7649.js",
+      "static/chunks/app/mounjaro-prices-uk/page-2c836151eb382bb9.js"
+    ],
+    "/mounjaro-vs-wegovy-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/app/mounjaro-vs-wegovy-uk/page-103aab29de4bb30d.js"
+    ],
+    "/saxenda-dosage-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/saxenda-dosage-guide/page-af917627888d9c5e.js"
+    ],
+    "/terms/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/terms/page-983bd7bb9c6dd2f2.js"
+    ],
+    "/safety-checklist/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/safety-checklist/page-111baa5474db62fd.js"
+    ],
+    "/saxenda-side-effects-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/saxenda-side-effects-guide/page-35a61e4fc26860d5.js"
+    ],
+    "/wegovy-dosage-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/wegovy-dosage-guide/page-22ac220abe22388a.js"
+    ],
+    "/wegovy-discount-codes/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/wegovy-discount-codes/page-876448ac6f6105a8.js"
+    ],
+    "/wegovy-side-effects-guide/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/wegovy-side-effects-guide/page-0a3a2b6cca5f89e6.js"
+    ],
+    "/saxenda-prices-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/5040-cdc9d12e073c7545.js",
+      "static/chunks/2656-af4d64500b3a171d.js",
+      "static/chunks/6066-028f37a6a2db7649.js",
+      "static/chunks/app/saxenda-prices-uk/page-f7d24fdbc0c5ba5b.js"
+    ],
+    "/weight-loss-injections-uk-explained/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/weight-loss-injections-uk-explained/page-b1e85dae1f6bbdb8.js"
+    ],
+    "/wegovy-vs-saxenda-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/wegovy-vs-saxenda-uk/page-e1085dcf167d4b37.js"
+    ],
+    "/why-trust-us/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/why-trust-us/page-4f393e8d4ad423c2.js"
+    ],
+    "/wegovy-prices-uk/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/8173-11e26eda69765b2c.js",
+      "static/chunks/1925-bdf362156d8762f1.js",
+      "static/chunks/5040-cdc9d12e073c7545.js",
+      "static/chunks/2656-af4d64500b3a171d.js",
+      "static/chunks/6066-028f37a6a2db7649.js",
+      "static/chunks/app/wegovy-prices-uk/page-1fe10089bb9f8af4.js"
+    ],
+    "/eligibility-checker/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/eligibility-checker/page-e2f8c8acd4c815eb.js"
+    ],
+    "/eligibility-checker/layout": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/eligibility-checker/layout-9142cc86e709eb38.js"
+    ],
+    "/uk-bmi-eligibility/page": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/231-81c3d299f52ffcb8.js",
+      "static/chunks/app/uk-bmi-eligibility/page-50c36eca2adfd304.js"
+    ],
+    "/uk-bmi-eligibility/layout": [
+      "static/chunks/webpack-e0b2d304866ce827.js",
+      "static/chunks/fd9d1056-81a530d22cd63fce.js",
+      "static/chunks/7023-af556e6d2ed7dc14.js",
+      "static/chunks/main-app-54bcd067ca917817.js",
+      "static/chunks/app/uk-bmi-eligibility/layout-77e3a050829e3280.js"
+    ]
+  }
+}

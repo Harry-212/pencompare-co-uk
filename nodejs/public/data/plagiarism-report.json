@@ -1,0 +1,350 @@
+{
+  "lastUpdated": "2026-03-25T04:13:02.146Z",
+  "totalScanned": 49,
+  "plagiarizedPages": 0,
+  "pages": [
+    {
+      "path": "/[slug]",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 166,
+      "sources": []
+    },
+    {
+      "path": "/about",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 217,
+      "sources": []
+    },
+    {
+      "path": "/admin/plagiarism-report",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 113,
+      "sources": []
+    },
+    {
+      "path": "/affiliate-disclosure",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 133,
+      "sources": []
+    },
+    {
+      "path": "/blog/[slug]",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 82,
+      "sources": []
+    },
+    {
+      "path": "/blog",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 42,
+      "sources": []
+    },
+    {
+      "path": "/compare-mounjaro-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 69,
+      "sources": []
+    },
+    {
+      "path": "/compare-wegovy-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 61,
+      "sources": []
+    },
+    {
+      "path": "/compare-weight-loss-injections-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 213,
+      "sources": []
+    },
+    {
+      "path": "/contact",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 60,
+      "sources": []
+    },
+    {
+      "path": "/editorial-policy",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 156,
+      "sources": []
+    },
+    {
+      "path": "/eligibility-checker",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 46,
+      "sources": []
+    },
+    {
+      "path": "/glp1-side-effects",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 172,
+      "sources": []
+    },
+    {
+      "path": "/gphc-registered-online-pharmacies-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 35,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/eligibility",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 133,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/glp1-vs-gip",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 123,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/how-glp1-works",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 152,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/nhs-vs-private",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 141,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 211,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/safety",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 131,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/side-effects",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 191,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/what-is-liraglutide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 143,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/what-is-mounjaro",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 173,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/what-is-saxenda",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 163,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/what-is-tirzepatide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 133,
+      "sources": []
+    },
+    {
+      "path": "/helpful-guides/what-is-wegovy",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 153,
+      "sources": []
+    },
+    {
+      "path": "/how-to-get-weight-loss-injections-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 275,
+      "sources": []
+    },
+    {
+      "path": "/locations",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 44,
+      "sources": []
+    },
+    {
+      "path": "/mounjaro-discount-codes",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 135,
+      "sources": []
+    },
+    {
+      "path": "/mounjaro-dosage-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 194,
+      "sources": []
+    },
+    {
+      "path": "/mounjaro-prices-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 344,
+      "sources": []
+    },
+    {
+      "path": "/mounjaro-side-effects-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 255,
+      "sources": []
+    },
+    {
+      "path": "/mounjaro-vs-saxenda-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 257,
+      "sources": []
+    },
+    {
+      "path": "/mounjaro-vs-wegovy-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 191,
+      "sources": []
+    },
+    {
+      "path": "/",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 1,
+      "sources": []
+    },
+    {
+      "path": "/privacy",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 131,
+      "sources": []
+    },
+    {
+      "path": "/safety-checklist",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 77,
+      "sources": []
+    },
+    {
+      "path": "/saxenda-dosage-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 179,
+      "sources": []
+    },
+    {
+      "path": "/saxenda-prices-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 349,
+      "sources": []
+    },
+    {
+      "path": "/saxenda-side-effects-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 271,
+      "sources": []
+    },
+    {
+      "path": "/terms",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 173,
+      "sources": []
+    },
+    {
+      "path": "/uk-bmi-eligibility",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 146,
+      "sources": []
+    },
+    {
+      "path": "/wegovy-discount-codes",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 159,
+      "sources": []
+    },
+    {
+      "path": "/wegovy-dosage-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 183,
+      "sources": []
+    },
+    {
+      "path": "/wegovy-prices-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 347,
+      "sources": []
+    },
+    {
+      "path": "/wegovy-side-effects-guide",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 241,
+      "sources": []
+    },
+    {
+      "path": "/wegovy-vs-saxenda-uk",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 216,
+      "sources": []
+    },
+    {
+      "path": "/weight-loss-injections-uk-explained",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 28,
+      "sources": []
+    },
+    {
+      "path": "/why-trust-us",
+      "plagiarismPercentage": 0,
+      "matchedWords": 0,
+      "wordCount": 204,
+      "sources": []
+    }
+  ]
+}
